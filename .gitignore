@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+**/graphify-out/cache/
+**/graphify-out/.graphify_python
+**/graphify-out/.graphify_root
+~$*.xlsx
